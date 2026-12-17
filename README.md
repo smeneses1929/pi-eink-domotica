@@ -152,3 +152,7 @@ Las claves, los enlaces, la calibración y los datos de conexión van en archivo
 ## Créditos
 
 Los controladores de `panel/lib/waveshare_epd/` son de Waveshare y conservan su licencia. Las letras Terminus, Quicksand y DejaVu se instalan con el sistema.
+
+## Licencia
+
+[MIT](LICENSE), salvo los controladores de `panel/lib/waveshare_epd/`, que conservan la licencia de Waveshare indicada en cada archivo.
