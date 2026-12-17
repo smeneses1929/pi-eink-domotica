@@ -1,0 +1,14 @@
+[Unit]
+Description=Panel tactil - luz de la habitacion
+After=network-online.target
+Wants=network-online.target
+[Service]
+User=pi
+WorkingDirectory=/home/pi/pi-eink-domotica/panel/luces
+ExecStart=/usr/bin/python3 /home/pi/pi-eink-domotica/panel/luces/panel.py
+Restart=on-failure
+RestartSec=5
+WatchdogSec=60
+TimeoutStopSec=10
+[Install]
+WantedBy=multi-user.target

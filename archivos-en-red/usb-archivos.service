@@ -1,0 +1,10 @@
+[Unit]
+Description=Carpeta Archivos por cable USB
+After=sys-kernel-config.mount smbd.service
+[Service]
+ExecStart=/opt/usb-archivos/usb.sh
+ExecStopPost=/opt/usb-archivos/usb.sh stop
+Restart=on-failure
+RestartSec=20
+[Install]
+WantedBy=multi-user.target

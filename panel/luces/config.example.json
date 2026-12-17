@@ -1,0 +1,11 @@
+{
+  "primero": "ana",
+  "gaming_morado": ["luis"],
+  "esperar_programa_ip": false,
+  "botones": [
+    {"nombre": "Off",   "url": "https://ENLACE-DE-VIRTUAL-SMART-HOME-PARA-APAGAR"},
+    {"nombre": "Bajo",  "url": "https://ENLACE-DE-VIRTUAL-SMART-HOME-PARA-BAJO"},
+    {"nombre": "Medio", "url": "https://ENLACE-DE-VIRTUAL-SMART-HOME-PARA-MEDIO"},
+    {"nombre": "Alto",  "url": "https://ENLACE-DE-VIRTUAL-SMART-HOME-PARA-ALTO"}
+  ]
+}

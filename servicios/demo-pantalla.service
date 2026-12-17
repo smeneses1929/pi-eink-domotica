@@ -1,0 +1,10 @@
+[Unit]
+Description=Demostracion de disenos (al terminar vuelve el panel de luces)
+Conflicts=panel-luces.service
+After=panel-luces.service
+[Service]
+User=pi
+WorkingDirectory=/home/pi/pi-eink-domotica/panel/demo
+ExecStart=/usr/bin/python3 /home/pi/pi-eink-domotica/panel/demo/demo.py
+ExecStopPost=+/bin/systemctl start --no-block panel-luces.service
+RuntimeMaxSec=2400

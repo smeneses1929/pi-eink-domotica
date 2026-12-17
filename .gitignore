@@ -1,0 +1,24 @@
+# Datos personales: nunca se suben. Copia los archivos *.example.* y rellénalos.
+panel/luces/config.json
+panel/luces/govee.json
+panel/luces/bombillos.json
+panel/luces/estado.json
+panel/calibracion.json
+panel/**/calibracion.json
+panel/demo/resultados.json
+windows/conexion.bat
+Clave Govee.txt
+Enlaces luz.txt
+*.txt.bak
+
+# Llaves y claves
+*.pem
+id_ed25519*
+*.key
+.env
+
+# Python y sistema
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
