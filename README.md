@@ -30,10 +30,15 @@ Las imágenes se generan con `docs/generar_imagenes.py` a partir de datos de mue
 
 ## Materiales
 
-- Raspberry Pi Zero 2 W con Raspberry Pi OS Bookworm de 64 bits
-- Waveshare 2.13" Touch e-Paper HAT, 250 × 122
-- Tarjeta microSD y fuente de 5 V
-- Bombillos Govee compatibles con la API (aquí, H6013) u otras luces conectadas a Alexa
+| Pieza | Notas | Enlace |
+|---|---|---|
+| Raspberry Pi Zero 2 W | Con pines GPIO soldados (versión **WH**) o con un header de 40 pines para soldar | [raspberrypi.com](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) |
+| Waveshare 2.13" Touch e-Paper HAT | 250 × 122, táctil capacitivo; existe versión con carcasa | [waveshare.com](https://www.waveshare.com/2.13inch-touch-e-paper-hat.htm) · [con carcasa](https://www.waveshare.com/product/2.13inch-touch-e-paper-hat-with-case.htm) |
+| Tarjeta microSD | 16 GB o más, con Raspberry Pi OS Bookworm de 64 bits | [raspberrypi.com](https://www.raspberrypi.com/products/sd-cards/) |
+| Fuente de 5 V micro USB | La oficial de 12,5 W | [raspberrypi.com](https://www.raspberrypi.com/products/micro-usb-power-supply/) |
+| Bombillos Govee | Compatibles con la API de Govee (aquí, H6013) | [govee.com](https://www.govee.com/) · [API](https://developer.govee.com/) |
+| Opcional: luces de Alexa | Cualquier luz que Alexa controle, más rutinas con [Virtual Smart Home](https://www.virtualsmarthome.xyz/url_routine_trigger/) | — |
+| Opcional: cable micro USB de datos | Para el modo de archivos por USB | — |
 
 > **Versión de la pantalla.** La unidad usada en este proyecto responde como **V2**. Con el controlador V4 también dibuja, pero cada cambio tarda unos 3 s en lugar de 0,25 s. Si el refresco es lento, se puede probar otro controlador en la clase `Screen` de `panel/luces/panel.py`.
 
