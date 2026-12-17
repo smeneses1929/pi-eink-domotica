@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#dfe6ee"/></pattern>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d2a38"/></marker>
+  </defs>
+  <rect width="900" height="380" fill="#f7f9fb"/><rect width="900" height="380" fill="url(#grid)"/>
+  <rect x="10" y="10" width="880" height="360" fill="none" stroke="#1d2a38" stroke-width="2"/>
+  <text x="24" y="38" font-size="18" font-weight="bold" fill="#1d2a38">ЛИСТ 2 · CONEXIONES</text>
+  <g fill="#fff" stroke="#1d2a38" stroke-width="2">
+    <rect x="40" y="150" width="170" height="80" rx="6"/>
+    <rect x="300" y="150" width="140" height="80" rx="6"/>
+    <rect x="530" y="70" width="170" height="70" rx="6"/>
+    <rect x="530" y="240" width="170" height="70" rx="6"/>
+    <rect x="760" y="240" width="110" height="70" rx="6"/>
+    <rect x="760" y="70" width="110" height="70" rx="6"/>
+  </g>
+  <g fill="#1d2a38" text-anchor="middle">
+    <text x="125" y="183" font-weight="bold">Panel e-ink</text><text x="125" y="203" font-size="11">Pi Zero 2 W</text><text x="125" y="219" font-size="11">panel-luces.service</text>
+    <text x="370" y="187" font-weight="bold">Router</text><text x="370" y="207" font-size="11">WiFi de casa</text>
+    <text x="615" y="100" font-weight="bold">API Govee</text><text x="615" y="120" font-size="11">nube · HTTPS</text>
+    <text x="615" y="270" font-weight="bold">Virtual Smart</text><text x="615" y="288" font-size="11">Home → rutina</text>
+    <text x="815" y="270" font-weight="bold">Alexa</text><text x="815" y="290" font-size="11">Echo</text>
+    <text x="815" y="100" font-weight="bold">Govee</text><text x="815" y="120" font-size="11">bombillos</text>
+  </g>
+  <g stroke="#1d2a38" stroke-width="2" fill="none" marker-end="url(#ar)">
+    <path d="M210 190H298"/><path d="M440 180L528 110"/><path d="M440 200L528 270"/><path d="M700 105H758"/><path d="M700 275H758"/>
+  </g>
+  <text x="805" y="333" text-anchor="middle" font-size="11" fill="#4b5b6b">→ luz (Bluetooth/WiFi)</text>
+  <text x="24" y="355" font-size="11" fill="#4b5b6b">El panel nunca habla directo con los bombillos: Govee responde por su API y las demás luces pasan por una rutina de Alexa.</text>
+</svg>

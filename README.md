@@ -42,6 +42,14 @@ Las imágenes se generan con `docs/generar_imagenes.py` a partir de datos de mue
 
 > **Versión de la pantalla.** La unidad usada en este proyecto responde como **V2**. Con el controlador V4 también dibuja, pero cada cambio tarda unos 3 s en lugar de 0,25 s. Si el refresco es lento, se puede probar otro controlador en la clase `Screen` de `panel/luces/panel.py`.
 
+## Montaje
+
+![Vista explotada: la pantalla encaja sobre los 40 pines de la Raspberry Pi Zero 2 WH](docs/montaje/montaje.svg)
+
+![Conexiones: el panel habla con la API de Govee y con Alexa a través de Virtual Smart Home](docs/montaje/arquitectura.svg)
+
+Los planos son dibujos esquemáticos, no a escala.
+
 ## Instalación
 
 En la Raspberry:
